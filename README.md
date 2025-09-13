@@ -1,1 +1,1 @@
-https://reactpractice.dev/articles/7-challenges-to-do-before-a-react-interview/?fbclid=IwZXh0bgNhZW0CMTAAAR2554j2LJzDh9-2bH5FbsB2LnUwwauUCIKqsTjVdeKRNt0h3WtIMYlAHZ8_aem_oMHhMNwOGxwM5ujMRYkxDg
+https://reactpractice.dev/articles/7-challenges-to-do-before-a-react-interview/
